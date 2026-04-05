@@ -1,0 +1,14 @@
+{
+  "status": "error",
+  "logs": [
+    "PDF created successfully: C:\\Users\\kacke\\Desktop\\quickaio\\quickaio_backend\\uploads\\pdfs\\test_analysis.pdf",
+    "PDF size: 119311 bytes",
+    "ERROR: Assistant run failed detail: [object Object]",
+    "ERROR: Error generating prompts: Error: Assistant run failed with status: failed. Error: {\"code\":\"rate_limit_exceeded\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.\"}",
+    "ERROR: FAILED Error: Assistant run failed with status: failed. Error: {\"code\":\"rate_limit_exceeded\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.\"}"
+  ],
+  "scraped_title": "QuickBid | AI Tender Analysis, Bid Automation & Government Contracting Platform",
+  "pdf_size": 119311,
+  "error": "Assistant run failed with status: failed. Error: {\"code\":\"rate_limit_exceeded\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.\"}",
+  "stack": "Error: Assistant run failed with status: failed. Error: {\"code\":\"rate_limit_exceeded\",\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.\"}\n    at OpenAIService.generatePromptsFromPDF (C:\\Users\\kacke\\Desktop\\quickaio\\quickaio_backend\\src\\services\\openai.service.ts:81:23)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async test (C:\\Users\\kacke\\Desktop\\quickaio\\quickaio_backend\\test-analysis.ts:54:24)"
+}
